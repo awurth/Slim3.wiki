@@ -36,7 +36,7 @@ $ gulp
 ```
 
 ## Setup cache files permissions
-The boilerplate use a cache system for Twig templates and the Monolog library for logging, so you have to make sure that PHP has write permissions on the `var/cache/` and `var/logs/` directories.
+The boilerplate uses a cache system for Twig templates and the Monolog library for logging, so you have to make sure that PHP has write permissions on the `var/cache/` and `var/logs/` directories.
 
 ## Update your database schema
 During the installation, Composer asked you the name of your database, so make sure you have created a database with the name you provided. Then you can create the tables by running this command
