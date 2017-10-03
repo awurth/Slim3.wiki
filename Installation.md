@@ -1,0 +1,45 @@
+# Installation
+
+## Create project using Composer
+``` bash
+$ composer create-project awurth/slim-base [project-name]
+```
+
+Composer will ask you to provide some information for the database connection, that will be stored in `app/parameters.yml`. This file is ignored by Git so all developers working on the project can have their own configuration.
+
+## Download client-side libraries
+``` bash
+$ bower install
+
+$ npm install
+```
+Bower will create a directory called `lib/` in the `public/` folder to store the jQuery and Semantic UI files.
+
+## Gulp
+This boilerplate uses Gulp to manage assets. The CSS and Javascript files are located in `src/App/Resources/assets/`, so you have to use Gulp after creating your project to generate the minified files in `public/`, which will be ignored by Git.
+
+### Install Gulp
+You can install Gulp globally on your system with the following command if you haven't done it yet
+``` bash
+$ npm install -g gulp-cli
+```
+
+### Generate assets
+If you just want to generate the default CSS and JS that comes with this skeleton, run the following command
+``` bash
+$ gulp build
+```
+
+If you want to run a watcher and begin coding, just run
+``` bash
+$ gulp
+```
+
+## Setup cache files permissions
+The boilerplate use a cache system for Twig templates and the Monolog library for logging, so you have to make sure that PHP has write permissions on the `var/cache/` and `var/logs/` directories.
+
+## Update your database schema
+During the installation, Composer asked you the name of your database, so make sure you have created a database with the name you provided. Then you can create the tables by running this command
+``` bash
+$ php app/database.php
+```
