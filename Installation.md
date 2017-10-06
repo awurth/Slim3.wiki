@@ -45,5 +45,5 @@ $ php app/database.php
 ```
 
 ## Check the installation
-Open your project in a browser and navigate to the `public/` folder for the prod environment.
-Go to `public/dev/` for the dev environment (displays errors details).
+Open your project in a browser and navigate to the `public/` folder to view the production environment.
+Go to `public/dev/` to use the development environment (displays errors details).
