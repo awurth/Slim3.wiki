@@ -8,7 +8,7 @@ Create a new class in `src/*/Controller` that extends the base `Controller` clas
 
 namespace Blog\Controller;
 
-use App\Controller;
+use App\Controller\Controller;
 
 class ArticleController extends Controller
 {
@@ -26,7 +26,7 @@ $controllers = [
 ```
 
 ### Adding a controller action
-Create a method in your controller class, with the `Request` as the first argument, the `Response` as the second argument, then the route placeholders as separate arguments
+Create a method in your controller class, with the `Request` as the first argument, the `Response` as the second argument, then the route placeholders as separate arguments (and not in an `$args` array)
 
 ``` php
 // src/Blog/Controller/ArticleController.php
@@ -39,6 +39,13 @@ use Slim\Http\Response;
 public function getArticle(Request $request, Response $response, $id)
 {
 }
+```
+
+If you want the old behavior, remove the following lines from `app/handlers.php`
+``` php
+$container['foundHandler'] = function () {
+    return new RequestResponseArgs();
+};
 ```
 
 ## Routing
