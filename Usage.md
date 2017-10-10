@@ -1,5 +1,3 @@
-# Usage
-
 ## Controller
 ### Controller class
 Create a new class in `src/*/Controller` that extends the base `Controller` class (`src/App/Controller/Controller.php`)
