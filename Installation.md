@@ -1,5 +1,3 @@
-# Installation
-
 ## Create project using Composer
 ``` bash
 $ composer create-project awurth/slim-base [project-name]
