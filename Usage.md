@@ -25,7 +25,7 @@ $controllers = [
 ];
 ```
 
-### Adding a controller action
+### Add a controller action
 Create a method in your controller class, with the `Request` as the first argument, the `Response` as the second argument, then the route placeholders as separate arguments (and not in an `$args` array)
 
 ``` php
