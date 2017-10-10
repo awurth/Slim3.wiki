@@ -1,5 +1,3 @@
-# Structure
-
 ## [app/](https://github.com/awurth/slim-base/tree/master/app)
 This is where you can configure your application before the handling of a request. You can configure your database connections, declare services in the container, define your database schema, etc.
 
