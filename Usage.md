@@ -1,0 +1,58 @@
+# Usage
+
+## Controller
+### Controller class
+Create a new class in `src/*/Controller` that extends the base `Controller` class (`src/App/Controller/Controller.php`)
+``` php
+// src/Blog/Controller/ArticleController.php
+
+namespace Blog\Controller;
+
+use App\Controller;
+
+class ArticleController extends Controller
+{
+}
+```
+
+### Register in the container
+``` php
+// app/controllers.php
+
+$controllers = [
+    // ...
+    'blog.article.controller' => 'Blog\Controller\ArticleController'
+];
+```
+
+### Adding a controller action
+Create a method in your controller class, with the `Request` as the first argument, the `Response` as the second argument, then the route placeholders as separate arguments
+
+``` php
+// src/Blog/Controller/ArticleController.php
+
+use Slim\Http\Request;
+use Slim\Http\Response;
+
+// ...
+
+public function getArticle(Request $request, Response $response, $id)
+{
+}
+```
+
+## Routing
+You can add routes in `app/routes.php` directly or include an other routing file
+
+``` php
+// app/routes.php
+
+require __DIR__ . '/../src/Blog/Resources/config/routing.php';
+```
+
+``` php
+// src/Blog/Resources/config/routing.php
+$app->group('/blog', function () {
+    $this->get('/article/{id}', 'blog.article.controller:getArticle')->setName('get_blog_article');
+});
+```
