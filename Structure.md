@@ -5,10 +5,10 @@ This is where you can configure your application before the handling of a reques
 - `dependencies.php`: This is where you can add services in the container
 - `handlers.php`: Customize error handlers here
 - `middleware.php`: Add global middleware here (middleware that will be executed before all requests)
-- `parameters.yml`: This is where your database connection infos are stored
 - `routes.php`: Put your application routes (or include routing files) here
-- `settings.php`: Your application's configuration
-- `settings_dev.php`: Development environment configuration
+- `config/config.php`: Your application's configuration
+- `config/config.dev.php`: Development environment configuration
+- `config/parameters.yml`: This is where your database connection infos are stored
 
 ## [bin/](https://github.com/awurth/slim-base/tree/master/bin)
 Binary or executable files
