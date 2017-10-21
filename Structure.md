@@ -5,7 +5,7 @@ This is where you can configure your application before the handling of a reques
 - `dependencies.php`: This is where you can add services in the container
 - `handlers.php`: Customize error handlers here
 - `middleware.php`: Add global middleware here (middleware that will be executed before all requests)
-- `routes.php`: Put your application routes (or include routing files) here
+- `routing.php`: Put your application routes (or include routing files) here
 - `config/config.php`: Your application's configuration
 - `config/config.dev.php`: Development environment configuration
 - `config/parameters.yml`: This is where your database connection infos are stored
