@@ -3,7 +3,7 @@
 $ composer create-project awurth/slim-base [project-name]
 ```
 
-Composer will ask you to provide some information for the database connection, that will be stored in `app/parameters.yml`. This file is ignored by Git so all developers working on the project can have their own configuration.
+Composer will ask you to provide some information for the database connection, that will be stored in `app/config/parameters.yml`. This file is ignored by Git so all developers working on the project can have their own configuration.
 
 ## Download client-side libraries
 ``` bash
@@ -12,7 +12,7 @@ $ npm install
 This will install Gulp dependencies, and Semantic UI in `public/assets/lib/semantic/`.
 
 ## Gulp
-This boilerplate uses Gulp to manage assets. The CSS and Javascript files are located in `src/*/Resources/assets/`, so you have to use Gulp after creating your project to generate the minified files in `public/`, which will be ignored by Git.
+This boilerplate uses Gulp to manage assets. The CSS and Javascript files are located in `src/*/Resources/assets/`, so you have to use Gulp after creating your project to generate the minified files in `public/assets/`, which will be ignored by Git.
 
 ### Install Gulp
 You can install Gulp globally on your system with the following command if you haven't done it yet
