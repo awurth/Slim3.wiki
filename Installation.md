@@ -37,7 +37,16 @@ The boilerplate uses a cache system for Twig templates and the Monolog library f
 ## Update your database schema
 During the installation, Composer asked you the name of your database, so make sure you have created a database with the name you provided. Then you can create the tables by running this command
 ``` bash
-$ php app/database.php
+$ php bin/console db
+```
+
+If you're using [Oh My Zsh](https://github.com/robbyrussell/oh-my-zsh), you can install the symfony2 plugin, which provides an alias and autocompletion:
+``` bash
+# Without Symfony2 plugin
+$ php bin/console db
+
+# With Symfony2 plugin
+$ sf db
 ```
 
 ## Check the installation
