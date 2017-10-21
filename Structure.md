@@ -10,6 +10,9 @@ This is where you can configure your application before the handling of a reques
 - `settings.php`: Your application's configuration
 - `settings_dev.php`: Development environment configuration
 
+## [bin/](https://github.com/awurth/slim-base/tree/master/bin)
+Binary or executable files
+
 ## [public/](https://github.com/awurth/slim-base/tree/master/public)
 All resources accessible by a web browser should be put in this folder (CSS, Javascript, images, etc.)
 
