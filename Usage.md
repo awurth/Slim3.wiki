@@ -1,6 +1,7 @@
 ## Controller
 ### Controller class
 Create a new class in `src/*/Controller` that extends the base `Controller` class (`src/App/Controller/Controller.php`)
+
 ``` php
 // src/Blog/Controller/ArticleController.php
 
@@ -39,7 +40,8 @@ public function getArticle(Request $request, Response $response, $id)
 }
 ```
 
-If you want the old behavior, remove the following lines from `app/handlers.php`
+If you want the default behavior, remove the following lines from `app/handlers.php`
+
 ``` php
 $container['foundHandler'] = function () {
     return new RequestResponseArgs();
