@@ -95,7 +95,7 @@ use Slim\Http\Response;
 
 public function getArticle(Request $request, Response $response, $id)
 {
-    $articles = Articles::find($id);
+    $articles = Article::find($id);
 
     return $this->twig->render($response, '@Blog/Article/show-article.twig', [
         'article' => $article
