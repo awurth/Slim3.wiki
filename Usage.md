@@ -20,7 +20,7 @@ class ArticleController extends Controller
 
 $controllers = [
     // ...
-    'blog.article.controller' => 'Blog\Controller\ArticleController'
+    'blog.article.controller' => 'App\Blog\Controller\ArticleController'
 ];
 ```
 
