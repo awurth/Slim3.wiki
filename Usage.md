@@ -1,6 +1,6 @@
 ## Controller
 ### Controller class
-Create a new class in `src/*/Controller` that extends the base `Controller` class (`src/Core/Controller/Controller.php`)
+Create a new class in `src/*/Controller` that extends the base `Controller` class ([`src/Core/Controller/Controller.php`](/awurth/Slim/blob/master/src/Core/Controller/Controller.php))
 
 ``` php
 // src/Blog/Controller/ArticleController.php
@@ -40,7 +40,7 @@ public function getArticle(Request $request, Response $response, $id)
 }
 ```
 
-If you want the default behavior, remove the following lines from `app/handlers.php`
+If you want the default behavior, remove the following lines from [`app/handlers.php`](/awurth/Slim/blob/master/app/handlers.php)
 
 ``` php
 $container['foundHandler'] = function () {
@@ -62,4 +62,24 @@ require __DIR__ . '/../src/Blog/Resources/config/routes.php';
 $app->group('/blog', function () {
     $this->get('/article/{id}', 'blog.article.controller:getArticle')->setName('get_blog_article');
 });
+```
+
+## Templating
+### Add Twig path
+We created a new "module" for our Blog where we'll want to add templates, but Twig does not know where to find those templates, so we have to tell it. To do so, we just add a Twig path in the main configuration file ([`app/config/config.yml`](/awurth/Slim/blob/master/app/config/config.php)). Templates are not PHP classes so we put them in the `Resources` directory of our Blog module:
+``` php
+// app/config/config.php
+
+return [
+    // ...
+
+    'twig' => [
+        'path' => [
+            // ...
+            'Blog' => $container['root_dir'] . '/src/Blog/Resources/templates'
+        ]
+    ],
+
+    // ...
+];
 ```
