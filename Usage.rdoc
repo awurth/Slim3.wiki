@@ -83,3 +83,38 @@ return [
     // ...
 ];
 ```
+
+### Render from the controller
+``` php
+// src/Blog/Controller/ArticleController.php
+
+use Slim\Http\Request;
+use Slim\Http\Response;
+
+// ...
+
+public function getArticle(Request $request, Response $response, $id)
+{
+    $articles = Articles::find($id);
+
+    return $this->twig->render($response, '@Blog/Article/show-article.twig', [
+        'article' => $article
+    ]);
+}
+```
+
+### Create the template
+``` twig
+{# src/Blog/Resources/templates/Article/show-article.twig #}
+
+{# Extend the base layout from 'src/Core/Resources/templates/layout.twig' #}
+{% extends '@Core/layout.twig' %}
+
+{% block title %}{{ parent() }} - Blog article{% endblock %}
+
+{% block body %}
+    <div class="ui container">
+        {# Display your articles here #}
+    </div>
+{% endblock %}
+```
