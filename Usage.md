@@ -1,13 +1,13 @@
 ## Controller
 ### Controller class
-Create a new class in `src/*/Controller` that extends the base `Controller` class (`src/App/Controller/Controller.php`)
+Create a new class in `src/*/Controller` that extends the base `Controller` class (`src/Core/Controller/Controller.php`)
 
 ``` php
 // src/Blog/Controller/ArticleController.php
 
-namespace Blog\Controller;
+namespace App\Blog\Controller;
 
-use App\Controller\Controller;
+use App\Core\Controller\Controller;
 
 class ArticleController extends Controller
 {
@@ -54,11 +54,11 @@ You can add routes in `app/routes.php` directly or include an other routing file
 ``` php
 // app/routes.php
 
-require __DIR__ . '/../src/Blog/Resources/config/routing.php';
+require __DIR__ . '/../src/Blog/Resources/config/routes.php';
 ```
 
 ``` php
-// src/Blog/Resources/config/routing.php
+// src/Blog/Resources/config/routes.php
 $app->group('/blog', function () {
     $this->get('/article/{id}', 'blog.article.controller:getArticle')->setName('get_blog_article');
 });
