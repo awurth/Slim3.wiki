@@ -1,3 +1,9 @@
+## [assets/](https://github.com/awurth/slim-base/tree/master/assets)
+Your application's assets (CSS/SASS, JS, etc.)
+
+## [bin/](https://github.com/awurth/slim-base/tree/master/bin)
+Binary or executable files
+
 ## [config/](https://github.com/awurth/slim-base/tree/master/config)
 This is where you can configure your application before the handling of a request. You can configure your database connections, declare services in the container, define your database schema, etc.
 
@@ -9,14 +15,14 @@ This is where you can configure your application before the handling of a reques
 - `services.php`: Your application's configuration
 - `services.dev.php`: Development environment configuration
 
-## [bin/](https://github.com/awurth/slim-base/tree/master/bin)
-Binary or executable files
-
 ## [public/](https://github.com/awurth/slim-base/tree/master/public)
 All resources accessible by a web browser should be put in this folder (CSS, Javascript, images, etc.)
 
 ## [src/](https://github.com/awurth/slim-base/tree/master/src)
 Your apllication's source code.
+
+## [templates/](https://github.com/awurth/slim-base/tree/master/templates)
+Twig templates.
 
 ## [tests/](https://github.com/awurth/slim-base/tree/master/tests)
 Functional tests with PHPUnit
