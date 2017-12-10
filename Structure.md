@@ -7,13 +7,36 @@ Binary or executable files
 ## [config/](https://github.com/awurth/slim-base/tree/master/config)
 This is where you can configure your application before the handling of a request. You can configure your database connections, declare services in the container, define your database schema, etc.
 
-- `controllers.php`: Here you can declare your controllers in the container (for simpler routing or using a controller as a service)
-- `container.php`: This is where you can register services in the container
-- `handlers.php`: Customize error handlers here
-- `middleware.php`: Add global middleware here (middleware that will be executed at the beginning of all requests)
-- `routes.php`: Put your application routes (or include routing files) here
-- `services.php`: Your application's configuration
-- `services.dev.php`: Development environment configuration
+<table>
+    <tr>
+        <td>controllers.php</td>
+        <td>Here you can declare your controllers in the container (for simpler routing or using a controller as a service)</td>
+    </tr>
+    <tr>
+        <td>container.php</td>
+        <td>This is where you can register services in the container</td>
+    </tr>
+    <tr>
+        <td>handlers.php</td>
+        <td>Customize error handlers here</td>
+    </tr>
+    <tr>
+        <td>middleware.php</td>
+        <td>Add global middleware here (middleware that will be executed at the beginning of all requests)</td>
+    </tr>
+    <tr>
+        <td>routes.php</td>
+        <td>Put your application routes (or include routing files) here</td>
+    </tr>
+    <tr>
+        <td>services.php</td>
+        <td>Your application's configuration</td>
+    </tr>
+    <tr>
+        <td>services.dev.php</td>
+        <td>Development environment configuration</td>
+    </tr>
+</table>
 
 ## [public/](https://github.com/awurth/slim-base/tree/master/public)
 All resources accessible by a web browser should be put in this folder (CSS, Javascript, images, etc.)
