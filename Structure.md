@@ -9,32 +9,40 @@ This is where you can configure your application before the handling of a reques
 
 <table>
     <tr>
-        <td>controllers.php</td>
-        <td>Here you can declare your controllers in the container (for simpler routing or using a controller as a service)</td>
-    </tr>
-    <tr>
-        <td>container.php</td>
+        <td><b>container.php</b></td>
         <td>This is where you can register services in the container</td>
     </tr>
     <tr>
-        <td>handlers.php</td>
+        <td><b>controllers.php</b></td>
+        <td>Here you can declare your controllers in the container (for simpler routing or using a controller as a service)</td>
+    </tr>
+    <tr>
+        <td><b>handlers.php</b></td>
         <td>Customize error handlers here</td>
     </tr>
     <tr>
-        <td>middleware.php</td>
+        <td><b>middleware.php</b></td>
         <td>Add global middleware here (middleware that will be executed at the beginning of all requests)</td>
     </tr>
     <tr>
-        <td>routes.php</td>
+        <td><b>routes.php</b></td>
         <td>Put your application routes (or include routing files) here</td>
     </tr>
     <tr>
-        <td>services.php</td>
+        <td><b>sentinel.php</b></td>
+        <td>Cartalyst Sentinel authentication library configuration file</td>
+    </tr>
+    <tr>
+        <td><b>services.php</b></td>
         <td>Your application's configuration</td>
     </tr>
     <tr>
-        <td>services.dev.php</td>
+        <td><b>services.dev.php</b></td>
         <td>Development environment configuration</td>
+    </tr>
+    <tr>
+        <td><b>slim.php</b></td>
+        <td>Slim settings</td>
     </tr>
 </table>
 
