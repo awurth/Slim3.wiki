@@ -12,5 +12,6 @@ This is an app skeleton for the Slim PHP Micro-Framework to get started quickly
 - Helpers for assets management, redirections, ...
 - An Admin section
 - Logs ([Monolog](https://github.com/Seldaek/monolog))
+- Dotenv configuration
 - Console commands for updating the database schema or creating users
 - Functionnal tests base ([PHPUnit](https://github.com/sebastianbergmann/phpunit))
