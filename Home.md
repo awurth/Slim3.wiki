@@ -10,7 +10,6 @@ This is an app skeleton for the Slim PHP Micro-Framework to get started quickly
 - CSS Framework [Semantic UI](https://github.com/Semantic-Org/Semantic-UI)
 - A **Gulpfile** with a watcher for *SASS* and *JS* files, and minification
 - Helpers for assets management, redirections, ...
-- An Admin section
 - Logs ([Monolog](https://github.com/Seldaek/monolog))
 - Dotenv configuration
 - Console commands for updating the database schema or creating users
