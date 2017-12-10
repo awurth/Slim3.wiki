@@ -50,7 +50,7 @@ $container['foundHandler'] = function () {
 You can add routes in `config/routes.php` directly or include an other routing file:
 
 ``` php
-// app/routes.php
+// config/routes.php
 
 require $app->getConfigurationDir().'/routes/blog.php';
 ```
