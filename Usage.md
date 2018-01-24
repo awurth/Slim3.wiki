@@ -42,6 +42,8 @@ If you want the default behavior, remove the following lines from [`config/handl
 
 ``` php
 $container['foundHandler'] = function () {
+    // ...
+
     return new RequestResponseArgs();
 };
 ```
