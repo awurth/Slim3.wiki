@@ -16,7 +16,7 @@ class ArticleController extends Controller
 ``` php
 // config/controllers.php
 
-$controllers = [
+return [
     // ...
     'blog.article.controller' => 'App\Controller\ArticleController'
 ];
